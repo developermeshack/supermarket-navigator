@@ -1,0 +1,30 @@
+{
+  "name": "Sample Supermarket",
+  "grid": [
+    "............",
+    ".##.##.##.#.",
+    ".##.##.##.#.",
+    ".##.##.##.#.",
+    "............",
+    ".##.##.##.#.",
+    ".##.##.##.#.",
+    ".##.##.##.#.",
+    "............"
+  ],
+  "entrance": [8, 0],
+  "checkout": [8, 11],
+  "products": [
+    { "name": "Maize flour", "section": "Baking", "cell": [2, 0] },
+    { "name": "Sugar", "section": "Baking", "cell": [3, 3] },
+    { "name": "Rice", "section": "Dry food", "cell": [1, 3] },
+    { "name": "Beans", "section": "Dry food", "cell": [6, 3] },
+    { "name": "Milk", "section": "Dairy", "cell": [1, 6] },
+    { "name": "Eggs", "section": "Dairy", "cell": [3, 6] },
+    { "name": "Bread", "section": "Bakery", "cell": [6, 6] },
+    { "name": "Tomatoes", "section": "Fresh food", "cell": [5, 9] },
+    { "name": "Bananas", "section": "Fresh food", "cell": [7, 9] },
+    { "name": "Tea leaves", "section": "Drinks", "cell": [2, 9] },
+    { "name": "Drinking water", "section": "Drinks", "cell": [2, 11] },
+    { "name": "Soap", "section": "Household", "cell": [6, 11] }
+  ]
+}
